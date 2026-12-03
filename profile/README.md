@@ -18,7 +18,3 @@ Messenger — приложение для общения, доступное в 
 
 **Стек:** Dart
 
-## Репозитории
-
-- [Веб-мессенджер](https://github.com/andreyvol2005/Messenger-Web)
-- [Мобильный мессенджер](https://github.com/andreyvol2005/Messenger-Mobile)
